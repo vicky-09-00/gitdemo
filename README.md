@@ -1,2 +1,3 @@
 # gitdemo
-a git demo repository
+a git demo repository updated
+
